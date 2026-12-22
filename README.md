@@ -2,6 +2,10 @@
 
 Small take-home app built with Next.js, React and TypeScript; no database or credentials required. It serves the provided historical service.json through a typed API and renders a filterable dashboard.
 
+## Live demo
+
+[Open the deployed dashboard](https://service-health-dashboard-five.vercel.app)
+
 ## Run locally
 
 Node.js 22.16+ is required. In Windows PowerShell, run from this directory:
